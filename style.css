@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Mono:wght@500&display=swap');
+
+/* ===== RESET ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'Roboto Mono', monospace;
+    background: #0a1f44;
+    color: #f7f3e9;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+.container { width: 90%; max-width: 1200px; margin: 0 auto; }
+
+/* ===== HEADER ===== */
+.header {
+    background: #b22234;
+    border-bottom: 5px solid #f7f3e9;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Bebas Neue';
+    font-size: 2.5em;
+    color: #f7f3e9;
+    text-decoration: none;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav a {
+    color: #f7f3e9;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav a:hover { 
+    background: #ffffff;
+    color: #000000; 
+}
+
+.btn-cta {
+    background: #000000;
+    color: #ffffff;
+    padding: 6px 14px;
+    border-radius: 2px;
+    font-weight: bold;
+}
+
+/* ===== HERO ===== */
+.hero-section {
+    background: url('usa-food-bg.jpg') no-repeat center/cover;
+    min-height: 600px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(10, 31, 68, 0.7);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    padding: 40px;
+}
+
+.hero-content h2 {
+    font-family: 'Bebas Neue';
+    font-size: 4em;
+    color: #b22234;
+    text-shadow: 2px 2px 0 #f7f3e9;
+}
+
+.slogan {
+    margin-top: 20px;
+    font-size: 1.1em;
+    background: rgba(0,0,0,0.5);
+    padding: 12px 25px;
+    display: inline-block;
+    border-radius: 3px;
+}
+
+/* ===== SPLIT SECTION ===== */
+.split-section {
+    padding: 80px 0;
+}
+
+.split-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+    align-items: center;
+}
+
+.split-section img {
+    width: 100%;
+    border: 4px solid #b22234;
+}
+
+.bg-dark { background: #111; }
+.bg-beige { background: #dfd4c4; color: #111; }
+.bg-blue { background: #0a1f44; }
+.bg-red { background: #b22234; }
+
+.text-block h3 {
+    font-family: 'Bebas Neue';
+    font-size: 2.8em;
+    margin-bottom: 15px;
+    color: #b22234;
+}
+
+/* ===== GALERÍA ===== */
+.gallery-section {
+    text-align: center;
+    padding: 90px 0;
+}
+
+.gallery-section h3 {
+    font-family: 'Bebas Neue';
+    font-size: 3em;
+    margin-bottom: 15px;
+}
+
+.intro-text {
+    font-style: italic;
+    margin-bottom: 40px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.gallery-item {
+    background: #f7f3e9;
+    color: #111;
+    padding: 20px;
+    border: 3px solid #b22234;
+    transition: transform 0.3s ease;
+    box-shadow: 5px 5px 0 #0a1f44;
+}
+
+.gallery-item:hover { transform: scale(1.05); }
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    border: 3px solid #0a1f44;
+    margin-bottom: 15px;
+}
+
+.tilt-left { transform: rotate(-2deg); }
+.tilt-right { transform: rotate(2deg); }
+
+/* ===== QUOTE SECTION ===== */
+.quote-section {
+    text-align: center;
+    padding: 80px 20px;
+    border-top: 5px solid #f7f3e9;
+    border-bottom: 5px solid #f7f3e9;
+}
+
+blockquote {
+    font-family: 'Bebas Neue';
+    font-size: 2em;
+    color: #f7f3e9;
+    margin-bottom: 15px;
+}
+
+cite {
+    font-style: italic;
+    color: #dfd4c4;
+}
+
+/* ===== CTA ===== */
+.cta-section {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.cta-section h2 {
+    font-family: 'Bebas Neue';
+    font-size: 3em;
+    margin-bottom: 15px;
+}
+
+/* ===== BOTONES ===== */
+.btn-primary {
+    background: #b22234;
+    color: #f7f3e9;
+    padding: 14px 25px;
+    border: none;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #f7f3e9;
+    color: #b22234;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: #111;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 0.9em;
+    color: #dfd4c4;
+    border-top: 4px solid #b22234;
+}
